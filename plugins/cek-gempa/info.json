@@ -1,0 +1,21 @@
+{
+    "name": "Cek Gempa BMKG",
+    "slug": "cek-gempa",
+    "version": "1.0.0",
+    "description": "Plugin untuk melihat informasi gempa terkini dari BMKG dan mengirim notifikasi otomatis via WhatsApp.",
+    "author": "spacibekti",
+    "requires_device": true,
+    "admin_only": false,
+    "nav": {
+        "label": "Cek Gempa BMKG",
+        "route_name": "cek-gempa",
+        "icon": "tabler-map-pin",
+        "route_pattern": "cek-gempa*",
+        "requires_device": true,
+        "admin_only": false
+    },
+    "nodejs": {
+        "server": "nodejs/server.js",
+        "route": "nodejs/route.js"
+    }
+}

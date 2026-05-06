@@ -1,0 +1,12 @@
+{
+    "name": "mpwa-cek-gempa",
+    "version": "1.0.0",
+    "description": "MPWA plugin: Cek Gempa BMKG",
+    "main": "server.js",
+    "dependencies": {
+        "axios": "^1.15.2",
+        "xml2js": "^0.6.2",
+        "mysql2": "^3.9.8",
+        "express": "^4.18.0"
+    }
+}

@@ -1,0 +1,38 @@
+/* Cek Gempa BMKG Plugin Styles */
+
+.shakemap-img {
+    max-height: 220px;
+    object-fit: cover;
+    border: 2px solid #dee2e6;
+    transition: transform 0.2s ease;
+}
+
+.shakemap-img:hover {
+    transform: scale(1.03);
+}
+
+#gempa-card .card-body {
+    min-height: 160px;
+}
+
+#btn-refresh.loading .tabler-refresh {
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    from { transform: rotate(0deg); }
+    to   { transform: rotate(360deg); }
+}
+
+.badge.fs-6 {
+    font-size: 1rem !important;
+    padding: 0.4em 0.8em;
+}
+
+#group-picker-row {
+    transition: all 0.3s ease;
+}
+
+.target-status-badge {
+    cursor: pointer;
+}
